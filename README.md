@@ -22,6 +22,12 @@
 
 </div>
 
+### `> whoami`
+
+I'm **Shan** — a Data Science undergrad at HCMUS. My work is mostly around AI, and sometimes just weird stuff. In my free time, I often join hackathons and competitions. Lately, I've been expanding my open-source contributions to learn new things while building my own thing ([**Refulgent**](https://refulgent.dev)).
+
+If you have an idea in mind, I'd love to hear it!
+
 ---
 
 ### `> cat contact.txt`
