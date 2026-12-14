@@ -22,9 +22,3 @@ Got an idea in mind? Feel free to reach out!
 </div>
 
 ---
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=graviton711&style=flat-square&color=9a6a2e&label=PROFILE+VIEWS)
-
-</div>
