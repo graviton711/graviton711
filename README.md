@@ -6,9 +6,9 @@
 
 ### `> whoami`
 
-I'm **Shan** — a Data Science undergrad at HCMUS. I mostly build around AI, and sometimes just weird stuff. I spent my first year on competitions and hackathons. Now I'm shifting to open source and shipping my own tools.
+I'm **Shan** — a 2nd-year Data Science & Statistics student at HCMUS.
 
-Got an idea in mind? Feel free to reach out!
+I learn from building and contributing. Check out some of my projects 👇
 
 ---
 
