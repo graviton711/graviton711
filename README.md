@@ -18,15 +18,14 @@
 ![infra: Cloudflare](https://img.shields.io/badge/infra-Cloudflare-9a6a2e?style=flat-square&labelColor=2a1c11&logo=cloudflare&logoColor=f4dfbd)
 ![infra: Vercel](https://img.shields.io/badge/infra-Vercel-9a6a2e?style=flat-square&labelColor=2a1c11&logo=vercel&logoColor=f4dfbd)
 ![infra: Render](https://img.shields.io/badge/infra-Render-9a6a2e?style=flat-square&labelColor=2a1c11&logo=render&logoColor=f4dfbd)
-![tool: Git](https://img.shields.io/badge/tool-Git-6f613f?style=flat-square&labelColor=2a1c11&logo=git&logoColor=f4dfbd)
 
 </div>
 
 ### `> whoami`
 
-I'm **Shan** — a Data Science undergrad at HCMUS. My work is mostly around AI, and sometimes just weird stuff. I spent my first year for competitions and hackathons. Now, I'm shifting to open source and shipping my own tools.
+I'm **Shan** — a Data Science undergrad at HCMUS. I mostly build around AI, and sometimes just weird stuff. I spent my first year on competitions and hackathons. Now I'm shifting to open source and shipping my own tools.
 
-If you have any idea in mind. Feel free to have a conversation!
+Got an idea in mind? Feel free to reach out!
 
 ---
 
@@ -34,8 +33,9 @@ If you have any idea in mind. Feel free to have a conversation!
 
 <div align="left">
 
-[![Email](https://img.shields.io/badge/MAIL-shan%40refulgent.dev-b5522b?style=flat-square&logo=cloudflare&logoColor=f4dfbd&labelColor=2a1c11)](mailto:shan@refulgent.dev)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Shan-6f613f?style=flat-square&logo=linkedin&logoColor=f4dfbd&labelColor=2a1c11)](https://www.linkedin.com/in/s%C6%A1n-phan-018529322/)
+[![Email](https://img.shields.io/badge/MAIL-shan%40refulgent.dev-b5522b?style=flat-square&labelColor=2a1c11)](mailto:shan@refulgent.dev)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Shan-6f613f?style=flat-square&labelColor=2a1c11)](https://www.linkedin.com/in/s%C6%A1n-phan-018529322/)
+
 </div>
 
 ---
