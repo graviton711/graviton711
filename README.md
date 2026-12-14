@@ -24,9 +24,9 @@
 
 ### `> whoami`
 
-I'm **Shan** — a Data Science undergrad at HCMUS. My work is mostly around AI, and sometimes just weird stuff. In my free time, I often join hackathons and competitions (literally spent my whole first year...). Lately, I've been expanding my open-source contributions to learn new things while building my own thing.
+I'm **Shan** — a Data Science undergrad at HCMUS. My work is mostly around AI, and sometimes just weird stuff. I spent my first year for competitions and hackathons. Now, I'm shifting to open source and shipping my own tools.
 
-If you have an idea in mind, I'd love to hear it!
+If you have any idea in mind. Feel free to have a conversation!
 
 ---
 
