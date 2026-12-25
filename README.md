@@ -16,7 +16,7 @@ I learn from building and contributing. Check out some of my projects 👇
 
 <div align="left">
 
-[![Email](https://img.shields.io/badge/MAIL-dungroi%40gmail.com-b5522b?style=flat-square&labelColor=2a1c11)](mailto:dungroi@gmail.com)
+[![Email](https://img.shields.io/badge/MAIL-dungroi19%40gmail.com-b5522b?style=flat-square&labelColor=2a1c11)](mailto:dungroi19@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Shan-6f613f?style=flat-square&labelColor=2a1c11)](https://www.linkedin.com/in/s%C6%A1n-phan-018529322/)
 
 </div>
